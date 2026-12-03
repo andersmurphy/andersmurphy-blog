@@ -60,8 +60,6 @@ style="width: 100%;	aspect-ratio: 1;	max-width: 600px"></iframe>
 
 Hopefully, this post shows you some of the great stuff you can do with view transitions in modern browsers.
 
-Code [can be found here](https://github.com/andersmurphy/hyperlith).
-
 **Thanks to** Everyone on the [Datastar discord](https://discord.gg/bnRNgZjgPh) who read drafts of this and gave me feedback.
 
 
