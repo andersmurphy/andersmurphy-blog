@@ -30,7 +30,7 @@ However, we can do our own paint holding with view transitions:
 }
 
 ::view-transition-old(root) {
-  animation: hold-old-page 100ms both;
+  animation: hold-old-page 300ms both;
   mix-blend-mode: both;
 }
 
@@ -47,11 +47,11 @@ However, we can do our own paint holding with view transitions:
 }
 ```
 
-The above CSS sets the view transition to hold the old root for 100ms and then switch to the new root. Note this doesn't delay the loading/fetching of the new root.
+The above CSS sets the view transition to hold the old root for 300ms and then switch to the new root. Note this doesn't delay the loading/fetching of the new root.
 
 ## You can try this out
 
-Scroll somewhere and then tap the TOP CORNER link and you'll see it work. If you open your network tab you'll even see the navigation.
+Scroll somewhere and then tap the TOP link and you'll see it work. If you open your network tab you'll even see the navigation.
 
 <iframe src="https://checkboxes.andersmurphy.com/" title="checkboxes"
 style="width: 100%;	aspect-ratio: 1;	max-width: 600px"></iframe>
