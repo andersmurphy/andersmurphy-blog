@@ -51,10 +51,7 @@ The above CSS sets the view transition to hold the old root for 300ms and then s
 
 ## You can try this out
 
-Scroll somewhere and then tap the TOP link and you'll see it work. If you open your network tab you'll even see the navigation.
-
-<iframe src="https://checkboxes.andersmurphy.com/" title="checkboxes"
-style="width: 100%;	aspect-ratio: 1;	max-width: 600px"></iframe>
+[In this demo](https://checkboxes.andersmurphy.com). Scroll somewhere and then tap the TOP link and you'll see it work. If you open your network tab you'll even see the navigation.
 
 ## Conclusion
 
