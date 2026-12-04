@@ -51,7 +51,7 @@ The above CSS sets the view transition to hold the old root for 300ms and then s
 
 ## You can try this out
 
-[In this demo](https://checkboxes.andersmurphy.com). Scroll somewhere and then tap the TOP link and you'll see it work. If you open your network tab you'll even see the navigation.
+[In this demo](https://cells.andersmurphy.com). Scroll somewhere and then tap the TOP link and you'll see it work. If you open your network tab you'll even see the navigation.
 
 ## Conclusion
 
